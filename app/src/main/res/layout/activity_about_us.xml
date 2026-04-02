@@ -1,0 +1,137 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/log">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/about_us_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About Us"
+                android:textSize="44sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="16dp" />
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Paragraph Content -->
+            <TextView
+                android:id="@+id/about_us_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome to LuxeVista Resort, your ultimate beachfront haven for luxury and relaxation. Nestled along pristine shores, we offer premium accommodations, unparalleled service, and a curated selection of exclusive amenities. From our ocean-view suites to our indulgent spa treatments, fine dining, and personalized experiences, we are dedicated to creating unforgettable memories for our guests. With the LuxeVista mobile app, you can seamlessly browse and book your perfect stay, reserve exclusive services, and explore nearby attractions, making your vacation truly effortless. At LuxeVista, your comfort and satisfaction are our priority."
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:lineSpacingExtra="8dp"
+                android:layout_marginBottom="24dp" />
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="12dp" />
+            <!-- Empty Box 3 -->
+
+            <!-- Contact Us Title -->
+            <TextView
+                android:id="@+id/contact_us_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Contact Us"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Telephone Number -->
+            <TextView
+                android:id="@+id/contact_us_phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Telephone No : 0704056379"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Email -->
+            <TextView
+                android:id="@+id/contact_us_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email: LuxeVista@gmail.com"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/contact_us_address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Address: Nalagasdeniya,Hikkaduwa."
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Icons -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal">
+
+                <!-- WhatsApp Icon -->
+                <ImageView
+                    android:id="@+id/whatsapp_icon"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="16dp"
+                    android:contentDescription="WhatsApp Icon"
+                    android:src="@drawable/wtsapp" />
+
+                <!-- Facebook Icon -->
+                <ImageView
+                    android:id="@+id/facebook_icon"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="16dp"
+                    android:contentDescription="Facebook Icon"
+                    android:src="@drawable/fb" />
+
+                <!-- Map Icon -->
+                <ImageView
+                    android:id="@+id/map_icon"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="5dp"
+                    android:contentDescription="Map Icon"
+                    android:src="@drawable/map" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,47 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardElevation="8dp"
+    app:cardCornerRadius="16dp"
+    android:padding="16dp"
+    android:backgroundTint="@android:color/white">
+
+    <!-- Main Content Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/backg"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Add Room Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="70dp"
+            android:layout_marginBottom="25dp"
+            android:padding="12dp"
+            android:text="Add Room"
+            android:textColor="@android:color/white"
+            app:backgroundTint="@color/colorPrimary"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:strokeColor="@android:color/white"
+            app:strokeWidth="1dp" />
+
+        <!-- RecyclerView for Rooms -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewRooms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:scrollbars="vertical"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
